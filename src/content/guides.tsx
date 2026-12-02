@@ -18,24 +18,24 @@ export const GUIDE_BODIES: Record<string, ReactNode> = {
   "uk-coaster-favourites-alton-towers-thorpe-park-blackpool": (
     <>
       <GuideP>
-        I&apos;ve ridden the coasters at three of the UK&apos;s best-known parks: Alton Towers and Thorpe Park on
-        summer visits, and Blackpool Pleasure Beach most recently, on Saturday 7 November 2026. Here are my
-        favourites at each park, my UK top three, which rides are rough, and what I&apos;d tell anyone planning a
-        trip.
+        I&apos;ve ridden the coasters at three of the UK&apos;s best-known parks: Alton Towers in April, Thorpe Park
+        in June, and Blackpool Pleasure Beach most recently, on Saturday 7 November 2026. Here are my favourites at
+        each park, my UK top three, which rides are rough, which park suits which kind of rider, and what I&apos;d
+        tell anyone planning a trip.
       </GuideP>
 
       <GuideH2>The parks at a glance</GuideH2>
       <GuideUl>
         <GuideLi>
-          <strong>Alton Towers:</strong> visited in summer, busy. Favourites: The Smiler, Oblivion and Nemesis
-          Reborn, plus Wicker Man for its theming.
+          <strong>Alton Towers:</strong> visited in April, busy. Favourites: The Smiler, Oblivion and Nemesis
+          Reborn, plus Wicker Man for its theming. The one I&apos;d skip: Th13teen.
         </GuideLi>
         <GuideLi>
-          <strong>Thorpe Park:</strong> visited in summer, busy. Favourites: Hyperia, Nemesis Inferno and Stealth.
+          <strong>Thorpe Park:</strong> visited in June, busy. Favourites: Hyperia, Nemesis Inferno and Stealth.
         </GuideLi>
         <GuideLi>
-          <strong>Blackpool Pleasure Beach:</strong> Saturday 7 November 2026, seven new credits. Favourites: Icon
-          and The Big One.
+          <strong>Blackpool Pleasure Beach:</strong> Saturday 7 November 2026, seven new credits. Cold, but the
+          queues weren&apos;t bad. Favourites: Icon and The Big One.
         </GuideLi>
       </GuideUl>
 
@@ -43,13 +43,15 @@ export const GUIDE_BODIES: Record<string, ReactNode> = {
       <GuideOl>
         <GuideLi>
           <GuideLink href={ride("The Smiler", 4364)}>The Smiler</GuideLink>, Alton Towers. Gerstlauer, opened 2013.
+          For the inversions.
         </GuideLi>
         <GuideLi>
-          <GuideLink href={ride("Hyperia", 5830)}>Hyperia</GuideLink>, Thorpe Park. Mack Rides, opened 2024.
+          <GuideLink href={ride("Hyperia", 5830)}>Hyperia</GuideLink>, Thorpe Park. Mack Rides, opened 2024. For
+          the airtime.
         </GuideLi>
         <GuideLi>
           <GuideLink href={ride("Nemesis Reborn", 2)}>Nemesis Reborn</GuideLink>, Alton Towers. Bolliger &amp;
-          Mabillard.
+          Mabillard. For how smooth it is.
         </GuideLi>
       </GuideOl>
       <GuideP>
@@ -61,16 +63,32 @@ export const GUIDE_BODIES: Record<string, ReactNode> = {
         My favourites here are The Smiler, Oblivion and Nemesis Reborn, and two of them made my UK top three.
       </GuideP>
       <GuideP>
+        The Smiler is my number one in the UK, and it&apos;s all about the inversions. There are 14 of them.
+      </GuideP>
+      <GuideP>
+        <GuideLink href={ride("Oblivion", 4359)}>Oblivion</GuideLink> is all about the drop. It gives you butterflies.
+        Nemesis Reborn is the opposite kind of ride: what stands out is how smooth it is.
+      </GuideP>
+      <GuideP>
         <GuideLink href={ride("Wicker Man", 1)}>Wicker Man</GuideLink> was amazing too. It has the best pre-show and
         theming of any ride at all three parks, so don&apos;t rush past the build-up: it&apos;s part of the ride.
       </GuideP>
+      <GuideP>If you&apos;re short on time, Th13teen is the one I&apos;d skip.</GuideP>
 
       <GuideH2>Thorpe Park</GuideH2>
-      <GuideP>
-        <GuideLink href={ride("Hyperia", 5830)}>Hyperia</GuideLink>,{" "}
-        <GuideLink href={ride("Nemesis Inferno", 641)}>Nemesis Inferno</GuideLink> and{" "}
-        <GuideLink href={ride("Stealth", 759)}>Stealth</GuideLink> are my favourites at Thorpe Park.
-      </GuideP>
+      <GuideP>My three favourites at Thorpe Park are each great for a different reason:</GuideP>
+      <GuideUl>
+        <GuideLi>
+          <GuideLink href={ride("Hyperia", 5830)}>Hyperia</GuideLink> has crazy airtime. It made my UK top three.
+        </GuideLi>
+        <GuideLi>
+          <GuideLink href={ride("Nemesis Inferno", 641)}>Nemesis Inferno</GuideLink> stays so close to the ground
+          at fast speeds.
+        </GuideLi>
+        <GuideLi>
+          <GuideLink href={ride("Stealth", 759)}>Stealth</GuideLink> has crazy acceleration.
+        </GuideLi>
+      </GuideUl>
       <GuideP>
         Colossus was good, but it&apos;s rough and quite bumpy on your head, so I only rode it once. If you&apos;re
         sensitive to that, one lap is plenty.
@@ -86,6 +104,9 @@ export const GUIDE_BODIES: Record<string, ReactNode> = {
       <GuideP>
         Blackpool has two sides. The newer rides are really good, and the old ones are rickety and rough in a way
         you won&apos;t find at the other two parks.
+      </GuideP>
+      <GuideP>
+        I went on a Saturday in November. It was cold, but fine, and the queues weren&apos;t bad.
       </GuideP>
       <GuideH3>The newer rides</GuideH3>
       <GuideP>
@@ -111,10 +132,9 @@ export const GUIDE_BODIES: Record<string, ReactNode> = {
         people don&apos;t like that feeling, and that&apos;s fine.
       </GuideP>
 
-      <GuideH2>Getting everything done in summer</GuideH2>
+      <GuideH2>Getting everything done on a busy day</GuideH2>
       <GuideP>
-        Alton Towers and Thorpe Park were both busy when I went in summer, but I still managed to get everything
-        done. The trick is to plan your day and know where each ride is before you arrive, so you aren&apos;t
+        Alton Towers and Thorpe Park were both busy when I went, but I still managed to get everything done. The trick is to plan your day and know where each ride is before you arrive, so you aren&apos;t
         walking back and forth across the park.
       </GuideP>
       <GuideP>
@@ -130,14 +150,29 @@ export const GUIDE_BODIES: Record<string, ReactNode> = {
         not everyone wants the big rides.
       </GuideP>
 
+      <GuideH2>Which park for which rider</GuideH2>
+      <GuideUl>
+        <GuideLi>
+          <strong>Thrill seekers:</strong> Alton Towers and Thorpe Park.
+        </GuideLi>
+        <GuideLi>
+          <strong>Families:</strong> Blackpool Pleasure Beach.
+        </GuideLi>
+      </GuideUl>
+      <GuideP>
+        Would I go back? Yes, to all three, and Alton Towers would be first.
+      </GuideP>
+
       <GuideH2>What I&apos;d tell a friend going next</GuideH2>
       <GuideUl>
-        <GuideLi>In summer, plan your route and know where each ride is. You can still do everything.</GuideLi>
+        <GuideLi>On a busy day, plan your route and know where each ride is. You can still do everything.</GuideLi>
         <GuideLi>Don&apos;t skip Wicker Man, and take in the pre-show.</GuideLi>
+        <GuideLi>If you&apos;re short on time at Alton Towers, Th13teen is the one to drop.</GuideLi>
         <GuideLi>Colossus is rough on your head; one ride might be enough.</GuideLi>
         <GuideLi>
           At Blackpool, the old coasters are bumpy by design. Love it or skip it, but know before you queue.
         </GuideLi>
+        <GuideLi>Blackpool in November is cold, but the queues weren&apos;t bad.</GuideLi>
       </GuideUl>
       <GuideP>
         All three parks have a full ride list on CoasterTrak:{" "}
