@@ -55,10 +55,11 @@ export const GUIDES: GuideMeta[] = [
     slug: "uk-coaster-favourites-alton-towers-thorpe-park-blackpool",
     title: "Alton Towers, Thorpe Park and Blackpool Pleasure Beach: my UK coaster favourites",
     description:
-      "A first-hand guide to three UK coaster parks: my favourite rides at Alton Towers, Thorpe Park and Blackpool Pleasure Beach, my UK top three, which old coasters are rough, and how to get everything done on a busy summer day.",
+      "A first-hand guide to three UK coaster parks: my favourite rides at Alton Towers, Thorpe Park and Blackpool Pleasure Beach and why, my UK top three, which old coasters are rough, which park suits which rider, and how to get everything done on a busy day.",
     summary: "My favourites at Alton Towers, Thorpe Park and Blackpool, plus my UK top three.",
     published: "2026-11-09",
-    readingMinutes: 3,
+    updated: "2026-12-02",
+    readingMinutes: 4,
     related: ["orlando-two-weeks-may-2026", "planning-park-leftovers", "first-park-day-credit-log"],
     author: "founder",
     keywords: [
