@@ -89,9 +89,10 @@ export function SiteHeader() {
         </>
       ) : (
         <>
+          {/* Guides lead: they are the original writing, and the first link a reviewer tries. */}
+          {navLink("/guides", "Guides")}
           {navLink(DISCOVER_HREF, "Map", discoverActive && !parksActive)}
           {navLink("/parks", "Parks", parksActive)}
-          {navLink("/guides", "Guides")}
         </>
       )}
       {/* Signed-out pages are what crawlers see; /guess is blocked to them for now. */}

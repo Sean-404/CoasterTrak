@@ -1,5 +1,9 @@
 import type { MetadataRoute } from "next";
-import { CATALOG_DETAIL_CRAWLABLE, CATALOG_DETAIL_ROBOTS_DISALLOW } from "@/lib/catalog-content";
+import {
+  ADSENSE_CRAWLER_DISALLOW,
+  CATALOG_DETAIL_CRAWLABLE,
+  CATALOG_DETAIL_ROBOTS_DISALLOW,
+} from "@/lib/catalog-content";
 import { listParksWithOriginalContent } from "@/lib/park-reviews-server";
 import { SITE_URL as BASE_URL } from "@/lib/site-url";
 import { parkSlug } from "@/lib/slug";
@@ -31,6 +35,19 @@ async function reopenedParkPaths(): Promise<string[]> {
   }
 }
 
+const PRIVATE_DISALLOW = [
+  "/admin",
+  "/account",
+  "/api/",
+  "/login",
+  "/reset-password",
+  "/wishlist",
+  "/stats",
+  "/friends",
+  "/users",
+  "/achievements",
+];
+
 export default async function robots(): Promise<MetadataRoute.Robots> {
   const reopened = await reopenedParkPaths();
   return {
@@ -39,18 +56,15 @@ export default async function robots(): Promise<MetadataRoute.Robots> {
         userAgent: "*",
         allow: ["/", ...reopened],
         disallow: [
-          "/admin",
-          "/account",
-          "/api/",
-          "/login",
-          "/reset-password",
-          "/wishlist",
-          "/stats",
-          "/friends",
-          "/users",
-          "/achievements",
+          ...PRIVATE_DISALLOW,
           ...(CATALOG_DETAIL_CRAWLABLE ? [] : CATALOG_DETAIL_ROBOTS_DISALLOW),
         ],
+      },
+      // The AdSense crawler ignores the "*" group, so it needs its own (see ADSENSE_CRAWLER_DISALLOW).
+      {
+        userAgent: "Mediapartners-Google",
+        allow: ["/"],
+        disallow: [...PRIVATE_DISALLOW, ...ADSENSE_CRAWLER_DISALLOW],
       },
     ],
     sitemap: `${BASE_URL}/sitemap.xml`,

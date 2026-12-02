@@ -83,6 +83,26 @@ export const CATALOG_LIST_ROBOTS = CATALOG_DETAIL_CRAWLABLE ? null : CATALOG_THI
 /** robots.txt paths that are blocked while CATALOG_DETAIL_CRAWLABLE is false. */
 export const CATALOG_DETAIL_ROBOTS_DISALLOW = ["/parks/", "/coasters/", "/guess"] as const;
 
+/**
+ * robots.txt paths blocked for the AdSense crawler (Mediapartners-Google). It ignores the
+ * `User-agent: *` group, so the blocks above never reached it: it kept crawling every park
+ * and coaster page, and AdSense judged the site on ~1,500 pages of Wikidata facts and
+ * Wikimedia photos next to a handful of guides. Ads only run on guides, so the crawler only
+ * needs the guides and the site pages. Everything here is either catalog data (list pages
+ * included, since "/parks" also covers "/parks/..."), a map or game with little text, or a
+ * member page. Unlike the `*` group this stays on even when CATALOG_DETAIL_CRAWLABLE is true,
+ * because search indexing and ad review are separate questions.
+ */
+export const ADSENSE_CRAWLER_DISALLOW = [
+  "/parks",
+  "/coasters",
+  "/guess",
+  "/map",
+  "/u/",
+  "/invite/",
+  "/notifications",
+] as const;
+
 export type ParkHighlightStats = {
   operatingCount: number;
   defunctCount: number;
